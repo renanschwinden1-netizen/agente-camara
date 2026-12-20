@@ -4,7 +4,7 @@ on:
   schedule:
     # Roda toda quarta e sexta às 06:00 UTC (03:00 da madrugada no horário de Brasília)
     - cron: '0 6 * * 3,5'
-  workflow_dispatch: # Permite rodar manualmente clicando em um botão no GitHub
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -33,12 +33,6 @@ jobs:
         run: python executar_robo.py
 
       - name: Salvar novos rascunhos e resumos no repositório
-        run: |
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "github-actions[bot]"
-          git add -A
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: atualiza coleta e resumo da Câmara" && git push)
-
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
