@@ -1,0 +1,104 @@
+{
+  "municipio": "Santo Amaro da Imperatriz - SC",
+  "atualizado_em": "2026-12-18",
+  "executivo": [
+    {
+      "cargo": "Prefeito",
+      "nome": "Gustavinho Abreu",
+      "partido_eleicao_2024": "PL",
+      "partido_atual": "PL"
+    },
+    {
+      "cargo": "Vice-prefeito",
+      "nome": "Douglas Machado",
+      "partido_eleicao_2024": "UNIÃO",
+      "partido_atual": "UNIÃO"
+    }
+  ],
+  "legislativo": [
+    {
+      "nome": "Adailton Machado",
+      "apelido": null,
+      "partido_eleicao_2024": "PSDB",
+      "partido_atual": "PSDB"
+    },
+    {
+      "nome": "Anderson Machado",
+      "apelido": null,
+      "partido_eleicao_2024": "UNIÃO",
+      "partido_atual": "UNIÃO"
+    },
+    {
+      "nome": "André Luiz Amaral Daufenbach",
+      "apelido": "Dé do Gás",
+      "partido_eleicao_2024": "PSDB",
+      "partido_atual": "PSDB"
+    },
+    {
+      "nome": "João Gabriel Abreu",
+      "apelido": "Biel do Dão",
+      "partido_eleicao_2024": "PP",
+      "partido_atual": "PP"
+    },
+    {
+      "nome": "Joaquim Paulo da Cunha",
+      "apelido": "Quinha",
+      "partido_eleicao_2024": "PSDB",
+      "partido_atual": "PSDB"
+    },
+    {
+      "nome": "Júlio Jacob Broering Neto",
+      "apelido": "Julinho",
+      "partido_eleicao_2024": "PODE",
+      "partido_atual": "PODE"
+    },
+    {
+      "nome": "Luciano Leon do Carmo",
+      "apelido": "Policial Leon",
+      "partido_eleicao_2024": "PL",
+      "partido_atual": "PL"
+    },
+    {
+      "nome": "Marcus Vinicius de Abreu Martins",
+      "apelido": "Marquinhos",
+      "partido_eleicao_2024": "PL",
+      "partido_atual": "PL"
+    },
+    {
+  "nome": "Nilto Lehmkuhl",
+  "apelido": "Caverna",
+  "partido_eleicao_2024": "MDB",
+  "partido_atual": "MDB"
+    },
+    {
+      "nome": "Ricardo Passig Turnes",
+      "apelido": "Tocha",
+      "partido_eleicao_2024": "MDB",
+      "partido_atual": "MDB"
+    },
+    {
+      "nome": "Sérgio Yoshikazu Tioka",
+      "apelido": "Japa",
+      "partido_eleicao_2024": "MDB",
+      "partido_atual": "MDB"
+    }
+  ],
+  "bairros_e_localidades": [
+    "Todo o município",
+    "Centro",
+    "Sul do Rio",
+    "Vila Santana",
+    "Caldas da Imperatriz",
+    "Sítio de Dentro",
+    "Calemba",
+    "Sertão",
+    "Braço São João",
+    "Fazenda Bom Jesus",
+    "Vargem Grande",
+    "Vargem do Braço",
+    "Fabrício",
+    "São Francisco",
+    "Canto dos Ganchos",
+    "Poço Fundo"
+  ]
+}
