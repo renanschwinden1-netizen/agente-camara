@@ -1,0 +1,5 @@
+requests
+pypdf
+yt-dlp
+youtube-transcript-api
+google-genai
