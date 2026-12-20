@@ -3,7 +3,7 @@ name: Checar Sessões da Câmara (SAI)
 on:
   schedule:
     # Roda toda terça e quinta às 10:00 UTC (07:00 no horário de Brasília)
-    - cron: '0 10 * * 2,4'
+    - cron: '0 6 * * 3,5'
   workflow_dispatch: # Permite rodar manualmente clicando em um botão no GitHub
 
 permissions:
@@ -36,5 +36,5 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add *.json *.md
+          git add -A
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: atualiza coleta e resumo da Câmara" && git push)
