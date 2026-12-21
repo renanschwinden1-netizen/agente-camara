@@ -22,6 +22,6 @@ Aqui está o resumo estruturado da 02ª Sessão Extraordinária da Câmara Munic
    - **Fabrício (Presidente do Sindicato):** Usou a Tribuna para agradecer o apoio dos vereadores, ponderar sobre a falta de diálogo prévio do Executivo com a categoria e pedir mais transparência em futuros projetos que afetem a vida funcional dos servidores.
 
 4.  **O que acompanhar a partir desta sessão**
-   * **Impacto financeiro e jurídico:** os desdobramentos e a aplicação prática do Tema 916 do STF, citado na tribuna sobre a vedação de FGTS para contratos temporários municipais via lei local.
-   * **Cumprimento de prazos:** se o pagamento das rescisões passará a ser realizado dentro do novo prazo de 10 dias após a sanção da lei.
-   * **Regência de classe:** se o Executivo apresentará um projeto futuro para equiparar a regência de classe entre professores efetivos e ACTs, demanda cobrada durante a sessão.
+   - **Impacto financeiro e jurídico:** os desdobramentos e a aplicação prática do Tema 916 do STF, citado na tribuna sobre a vedação de FGTS para contratos temporários municipais via lei local.
+   - **Cumprimento de prazos:** se o pagamento das rescisões passará a ser realizado dentro do novo prazo de 10 dias após a sanção da lei.
+   - **Regência de classe:** se o Executivo apresentará um projeto futuro para equiparar a regência de classe entre professores efetivos e ACTs, demanda cobrada durante a sessão.
